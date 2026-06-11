@@ -1,0 +1,204 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6AD854E6697E4ECABFD60FFE /* ThinkTwiceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13710C59E8FE45338596BDCB /* ThinkTwiceApp.swift */; };
+		884ED61BF6C94010B0CEB8F5 /* ReminderDelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1DBE12DAA0C42858B47ED80 /* ReminderDelay.swift */; };
+		B09A2D8A383E4645A390D79E /* ReminderStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBC08115E5B9404A89AE6714 /* ReminderStatus.swift */; };
+		36FBB334EC2946479EA7E4AA /* ReminderItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B1D400FE66416C869DD065 /* ReminderItem.swift */; };
+		8A276116ADF1446A9BBFF94C /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F71A2830296C4663A84640CC /* ReminderScheduler.swift */; };
+		4640C3A85719428A92EA2AB5 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8883BF9ACBAF45DEBFD78763 /* NotificationService.swift */; };
+		9111B3EAB24D40ABA64CBD3E /* NewReminderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E79FCAE0D7C480BB5F13481 /* NewReminderViewModel.swift */; };
+		73B380736D5E4531A5FDDAD9 /* SwipeReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77ADB183A6FD4A4296C1DC9C /* SwipeReviewViewModel.swift */; };
+		05B814AC768540D196B9BF31 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2351EFA89558417195054962 /* HomeView.swift */; };
+		FBF5662AB2A5405092191898 /* NewReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB22342A872C44ACB387E229 /* NewReminderView.swift */; };
+		5965EABCAB964ABBA92A4788 /* DelayPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D345654ED3884244BFACAC16 /* DelayPickerView.swift */; };
+		96FB5F016AED40FDA1F4B697 /* SwipeReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3147E2AC8E4751B9004364 /* SwipeReviewView.swift */; };
+		A6A4B87BFE7B458C8B776BC5 /* ReminderCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4340FC28250495FAE6C373A /* ReminderCardView.swift */; };
+		0DF39F16CF464901BE1FA9EB /* ReminderListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBF6CE79862447DBAC2F85C4 /* ReminderListView.swift */; };
+		4BCB80BFA5DB4DEDB491E6B7 /* PreviewContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B4875B621A4A06BED4F73E /* PreviewContent.swift */; };
+		1EEAF31F12E04AD686A44D78 /* ReminderSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CE97F82B194F48BD6F7A62 /* ReminderSchedulerTests.swift */; };
+		5D343E0749114415B4A50783 /* NewReminderViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA327062EA714E4881C32A8D /* NewReminderViewModelTests.swift */; };
+		28FA3D11D1D34C6D98802D8E /* ThinkTwiceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C676790225042C08598B8E6 /* ThinkTwiceUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3089CAAEBB9C4660B0E91205 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70C3E9D74FE142C092D232B9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 76ACC141A86D480BB17AEC85;
+			remoteInfo = ThinkTwice;
+		};
+		10EFD2927FD742E8BB7F6064 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70C3E9D74FE142C092D232B9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 76ACC141A86D480BB17AEC85;
+			remoteInfo = ThinkTwice;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		13710C59E8FE45338596BDCB /* ThinkTwiceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkTwiceApp.swift; sourceTree = "<group>"; };
+		E1DBE12DAA0C42858B47ED80 /* ReminderDelay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderDelay.swift; sourceTree = "<group>"; };
+		DBC08115E5B9404A89AE6714 /* ReminderStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderStatus.swift; sourceTree = "<group>"; };
+		78B1D400FE66416C869DD065 /* ReminderItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderItem.swift; sourceTree = "<group>"; };
+		F71A2830296C4663A84640CC /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		8883BF9ACBAF45DEBFD78763 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		9E79FCAE0D7C480BB5F13481 /* NewReminderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewReminderViewModel.swift; sourceTree = "<group>"; };
+		77ADB183A6FD4A4296C1DC9C /* SwipeReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeReviewViewModel.swift; sourceTree = "<group>"; };
+		2351EFA89558417195054962 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		EB22342A872C44ACB387E229 /* NewReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewReminderView.swift; sourceTree = "<group>"; };
+		D345654ED3884244BFACAC16 /* DelayPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelayPickerView.swift; sourceTree = "<group>"; };
+		1D3147E2AC8E4751B9004364 /* SwipeReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeReviewView.swift; sourceTree = "<group>"; };
+		E4340FC28250495FAE6C373A /* ReminderCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCardView.swift; sourceTree = "<group>"; };
+		FBF6CE79862447DBAC2F85C4 /* ReminderListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderListView.swift; sourceTree = "<group>"; };
+		27B4875B621A4A06BED4F73E /* PreviewContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewContent.swift; sourceTree = "<group>"; };
+		40CE97F82B194F48BD6F7A62 /* ReminderSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSchedulerTests.swift; sourceTree = "<group>"; };
+		EA327062EA714E4881C32A8D /* NewReminderViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewReminderViewModelTests.swift; sourceTree = "<group>"; };
+		0C676790225042C08598B8E6 /* ThinkTwiceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkTwiceUITests.swift; sourceTree = "<group>"; };
+		61291E72FE6A4A14B61A57D7 /* ThinkTwice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThinkTwice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B27523DC495A463CB0705AA8 /* ThinkTwiceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ThinkTwiceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D7160850D834640B23656C8 /* ThinkTwiceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ThinkTwiceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4BB94C61BB55437890594191 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D35A5F263D0049FE96BE721A /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5F370F25FBD94C30A5149A7E /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		996E4DEEE3B640369EBA963E /* Main Group */ = {
+			isa = PBXGroup;
+			children = (
+				E58D1A4CBC464A02B17AAAF9 /* ThinkTwice */,
+				53AF48A36EEC42B2AF83E150 /* ThinkTwiceTests */,
+				49B29268D73647389D6DB394 /* ThinkTwiceUITests */,
+				F24ABB0E69E9453292921727 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E58D1A4CBC464A02B17AAAF9 /* ThinkTwice */ = {
+			isa = PBXGroup;
+			children = (
+				8C7D8548F56149AAB344385F /* App */,
+				8E0B2A19C66F44A9B6ACE6BA /* Models */,
+				1BE5580774C24FC5A0AF8F0E /* Services */,
+				EA85DCD4BCEC40D484C5543C /* ViewModels */,
+				309A8088EC8D4D8F8005B5F8 /* Views */,
+				98BB71D0F0C24334B55C33C1 /* Resources */,
+			);
+			path = ThinkTwice;
+			sourceTree = "<group>";
+		};
+		8C7D8548F56149AAB344385F /* App */ = {isa = PBXGroup; children = (13710C59E8FE45338596BDCB /* ThinkTwiceApp.swift */); path = App; sourceTree = "<group>"; };
+		8E0B2A19C66F44A9B6ACE6BA /* Models */ = {isa = PBXGroup; children = (E1DBE12DAA0C42858B47ED80 /* ReminderDelay.swift */, DBC08115E5B9404A89AE6714 /* ReminderStatus.swift */, 78B1D400FE66416C869DD065 /* ReminderItem.swift */); path = Models; sourceTree = "<group>"; };
+		1BE5580774C24FC5A0AF8F0E /* Services */ = {isa = PBXGroup; children = (F71A2830296C4663A84640CC /* ReminderScheduler.swift */, 8883BF9ACBAF45DEBFD78763 /* NotificationService.swift */); path = Services; sourceTree = "<group>"; };
+		EA85DCD4BCEC40D484C5543C /* ViewModels */ = {isa = PBXGroup; children = (9E79FCAE0D7C480BB5F13481 /* NewReminderViewModel.swift */, 77ADB183A6FD4A4296C1DC9C /* SwipeReviewViewModel.swift */); path = ViewModels; sourceTree = "<group>"; };
+		309A8088EC8D4D8F8005B5F8 /* Views */ = {isa = PBXGroup; children = (2351EFA89558417195054962 /* HomeView.swift */, EB22342A872C44ACB387E229 /* NewReminderView.swift */, D345654ED3884244BFACAC16 /* DelayPickerView.swift */, 1D3147E2AC8E4751B9004364 /* SwipeReviewView.swift */, E4340FC28250495FAE6C373A /* ReminderCardView.swift */, FBF6CE79862447DBAC2F85C4 /* ReminderListView.swift */); path = Views; sourceTree = "<group>"; };
+		98BB71D0F0C24334B55C33C1 /* Resources */ = {isa = PBXGroup; children = (27B4875B621A4A06BED4F73E /* PreviewContent.swift */); path = Resources; sourceTree = "<group>"; };
+		53AF48A36EEC42B2AF83E150 /* ThinkTwiceTests */ = {isa = PBXGroup; children = (40CE97F82B194F48BD6F7A62 /* ReminderSchedulerTests.swift */, EA327062EA714E4881C32A8D /* NewReminderViewModelTests.swift */); path = ThinkTwiceTests; sourceTree = "<group>"; };
+		49B29268D73647389D6DB394 /* ThinkTwiceUITests */ = {isa = PBXGroup; children = (0C676790225042C08598B8E6 /* ThinkTwiceUITests.swift */); path = ThinkTwiceUITests; sourceTree = "<group>"; };
+		F24ABB0E69E9453292921727 /* Products */ = {isa = PBXGroup; children = (61291E72FE6A4A14B61A57D7 /* ThinkTwice.app */, B27523DC495A463CB0705AA8 /* ThinkTwiceTests.xctest */, 6D7160850D834640B23656C8 /* ThinkTwiceUITests.xctest */); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		76ACC141A86D480BB17AEC85 /* ThinkTwice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17884B66CD804F8E8985D351 /* Build configuration list for PBXNativeTarget "ThinkTwice" */;
+			buildPhases = (B26CAF6B38974EB7896A1921 /* Sources */, 4BB94C61BB55437890594191 /* Frameworks */,);
+			buildRules = ();
+			dependencies = ();
+			name = ThinkTwice;
+			productName = ThinkTwice;
+			productReference = 61291E72FE6A4A14B61A57D7 /* ThinkTwice.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EC143A9A83064EE880927E78 /* ThinkTwiceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC75E190FA6A4E78A2D32A9A /* Build configuration list for PBXNativeTarget "ThinkTwiceTests" */;
+			buildPhases = (EDD3D6E60F57433EA4CC7D64 /* Sources */, D35A5F263D0049FE96BE721A /* Frameworks */,);
+			buildRules = ();
+			dependencies = (6450C4DDBEEF45E78EDEB13E /* PBXTargetDependency */,);
+			name = ThinkTwiceTests;
+			productName = ThinkTwiceTests;
+			productReference = B27523DC495A463CB0705AA8 /* ThinkTwiceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0A8356AC827D4AF393A8790D /* ThinkTwiceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25477064CFB2440B9027C2D7 /* Build configuration list for PBXNativeTarget "ThinkTwiceUITests" */;
+			buildPhases = (A95DB5326B794EE6AECE00CC /* Sources */, 5F370F25FBD94C30A5149A7E /* Frameworks */,);
+			buildRules = ();
+			dependencies = (FE6A12DF568F4A3F958D2539 /* PBXTargetDependency */,);
+			name = ThinkTwiceUITests;
+			productName = ThinkTwiceUITests;
+			productReference = 6D7160850D834640B23656C8 /* ThinkTwiceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		70C3E9D74FE142C092D232B9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					76ACC141A86D480BB17AEC85 = {CreatedOnToolsVersion = 16.0;};
+					EC143A9A83064EE880927E78 = {CreatedOnToolsVersion = 16.0; TestTargetID = 76ACC141A86D480BB17AEC85;};
+					0A8356AC827D4AF393A8790D = {CreatedOnToolsVersion = 16.0; TestTargetID = 76ACC141A86D480BB17AEC85;};
+				};
+			};
+			buildConfigurationList = 7CF68B467C5B421596CF8D21 /* Build configuration list for PBXProject "ThinkTwice" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = 996E4DEEE3B640369EBA963E /* Main Group */;
+			productRefGroup = F24ABB0E69E9453292921727 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (76ACC141A86D480BB17AEC85 /* ThinkTwice */, EC143A9A83064EE880927E78 /* ThinkTwiceTests */, 0A8356AC827D4AF393A8790D /* ThinkTwiceUITests */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B26CAF6B38974EB7896A1921 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (6AD854E6697E4ECABFD60FFE, 884ED61BF6C94010B0CEB8F5, B09A2D8A383E4645A390D79E, 36FBB334EC2946479EA7E4AA, 8A276116ADF1446A9BBFF94C, 4640C3A85719428A92EA2AB5, 9111B3EAB24D40ABA64CBD3E, 73B380736D5E4531A5FDDAD9, 05B814AC768540D196B9BF31, FBF5662AB2A5405092191898, 5965EABCAB964ABBA92A4788, 96FB5F016AED40FDA1F4B697, A6A4B87BFE7B458C8B776BC5, 0DF39F16CF464901BE1FA9EB, 4BCB80BFA5DB4DEDB491E6B7,); runOnlyForDeploymentPostprocessing = 0; };
+		EDD3D6E60F57433EA4CC7D64 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (1EEAF31F12E04AD686A44D78, 5D343E0749114415B4A50783,); runOnlyForDeploymentPostprocessing = 0; };
+		A95DB5326B794EE6AECE00CC /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (28FA3D11D1D34C6D98802D8E,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6450C4DDBEEF45E78EDEB13E /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 76ACC141A86D480BB17AEC85 /* ThinkTwice */; targetProxy = 3089CAAEBB9C4660B0E91205 /* PBXContainerItemProxy */; };
+		FE6A12DF568F4A3F958D2539 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 76ACC141A86D480BB17AEC85 /* ThinkTwice */; targetProxy = 10EFD2927FD742E8BB7F6064 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0AF65A2259E44D2387398B0D /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ANALYZER_NONNULL = YES; CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE; CLANG_CXX_LANGUAGE_STANDARD = "gnu++20"; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_ENABLE_OBJC_WEAK = YES; CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES; CLANG_WARN_BOOL_CONVERSION = YES; CLANG_WARN_COMMA = YES; CLANG_WARN_CONSTANT_CONVERSION = YES; CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES; CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; CLANG_WARN_EMPTY_BODY = YES; CLANG_WARN_ENUM_CONVERSION = YES; CLANG_WARN_INFINITE_RECURSION = YES; CLANG_WARN_INT_CONVERSION = YES; CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES; CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES; CLANG_WARN_OBJC_LITERAL_CONVERSION = YES; CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR; CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES; CLANG_WARN_RANGE_LOOP_ANALYSIS = YES; CLANG_WARN_STRICT_PROTOTYPES = YES; CLANG_WARN_SUSPICIOUS_MOVE = YES; CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE; CLANG_WARN_UNREACHABLE_CODE = YES; CLANG_WARN__DUPLICATE_METHOD_MATCH = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_DYNAMIC_NO_PIC = NO; GCC_NO_COMMON_BLOCKS = YES; GCC_OPTIMIZATION_LEVEL = 0; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)",); GCC_WARN_64_TO_32_BIT_CONVERSION = YES; GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR; GCC_WARN_UNDECLARED_SELECTOR = YES; GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE; GCC_WARN_UNUSED_FUNCTION = YES; GCC_WARN_UNUSED_VARIABLE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; MTL_FAST_MATH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		EC9556ED85D846458AD181C4 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ANALYZER_NONNULL = YES; CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE; CLANG_CXX_LANGUAGE_STANDARD = "gnu++20"; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_ENABLE_OBJC_WEAK = YES; CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES; CLANG_WARN_BOOL_CONVERSION = YES; CLANG_WARN_COMMA = YES; CLANG_WARN_CONSTANT_CONVERSION = YES; CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES; CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; CLANG_WARN_EMPTY_BODY = YES; CLANG_WARN_ENUM_CONVERSION = YES; CLANG_WARN_INFINITE_RECURSION = YES; CLANG_WARN_INT_CONVERSION = YES; CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES; CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES; CLANG_WARN_OBJC_LITERAL_CONVERSION = YES; CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR; CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES; CLANG_WARN_RANGE_LOOP_ANALYSIS = YES; CLANG_WARN_STRICT_PROTOTYPES = YES; CLANG_WARN_SUSPICIOUS_MOVE = YES; CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE; CLANG_WARN_UNREACHABLE_CODE = YES; CLANG_WARN__DUPLICATE_METHOD_MATCH = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR; GCC_WARN_UNDECLARED_SELECTOR = YES; GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE; GCC_WARN_UNUSED_FUNCTION = YES; GCC_WARN_UNUSED_VARIABLE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MTL_ENABLE_DEBUG_INFO = NO; MTL_FAST_MATH = YES; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		C5C15EF3BBE0469297D61B90 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_ASSET_PATHS = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zeyuning.thinktwice; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		5183B90761784F05A8164E26 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_ASSET_PATHS = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zeyuning.thinktwice; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		7232877F5472427B938F1366 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zeyuning.thinktwiceTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ThinkTwice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ThinkTwice"; }; name = Debug; };
+		4357C1F744584F5BB4DB18D0 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zeyuning.thinktwiceTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ThinkTwice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ThinkTwice"; }; name = Release; };
+		9D1455F6889C43C58E531515 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zeyuning.thinktwiceUITests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = ThinkTwice; }; name = Debug; };
+		B78A960BDAFE471AA2071E16 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zeyuning.thinktwiceUITests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = ThinkTwice; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7CF68B467C5B421596CF8D21 /* Build configuration list for PBXProject "ThinkTwice" */ = {isa = XCConfigurationList; buildConfigurations = (0AF65A2259E44D2387398B0D /* Debug */, EC9556ED85D846458AD181C4 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		17884B66CD804F8E8985D351 /* Build configuration list for PBXNativeTarget "ThinkTwice" */ = {isa = XCConfigurationList; buildConfigurations = (C5C15EF3BBE0469297D61B90 /* Debug */, 5183B90761784F05A8164E26 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		EC75E190FA6A4E78A2D32A9A /* Build configuration list for PBXNativeTarget "ThinkTwiceTests" */ = {isa = XCConfigurationList; buildConfigurations = (7232877F5472427B938F1366 /* Debug */, 4357C1F744584F5BB4DB18D0 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		25477064CFB2440B9027C2D7 /* Build configuration list for PBXNativeTarget "ThinkTwiceUITests" */ = {isa = XCConfigurationList; buildConfigurations = (9D1455F6889C43C58E531515 /* Debug */, B78A960BDAFE471AA2071E16 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 70C3E9D74FE142C092D232B9 /* Project object */;
+}
